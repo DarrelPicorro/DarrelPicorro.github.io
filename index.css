@@ -77,3 +77,10 @@ padding: 50px 25px;
 width: min(32vw, 360px);
 flex-shrink: 0;
 }
+ol li{
+      text-align:center;
+      width:300px;
+      }
+html {
+    scroll-behavior:smooth;
+    }
